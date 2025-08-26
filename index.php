@@ -541,7 +541,7 @@ if ('serviceWorker' in navigator) {
 </script>
 
 <script src="toggler.js"></script>
-<marquee behavior="" direction="left" style="color:white;">....................................................ASHUB SHAFQAT - HAMNA NAZAR ...............................................................BS-SE-6TH................................................................2022-ag(8058,8054)........................................................</marquee>
+<marquee behavior="" direction="left" style="color:white;">....................................................Created by HAMNA NAZAR....................................................Co Partner ASHUB SHAFQAT....................................................</marquee>
 </body>
 
 </html>

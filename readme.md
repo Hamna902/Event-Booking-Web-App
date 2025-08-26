@@ -50,7 +50,8 @@ EventBuzz is a PHP-based  Web App (WA) that allows users to browse events, book 
 
 ## Authors
 
-- Created by [ASHUB SHAFQAT - HAMNA NAZAR]
+- Created by HAMNA NAZAR
+- Co Partner ASHUB SHAFQAT
 - UNIVERSITY OF AGRICULTURE FAISLABAD 2022-2026
 ---
 
